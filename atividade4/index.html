@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 4</title>
+    <style>
+        canvas {
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <label for="corPincel">Cor do Pincel:</label>
+        <input type="color" id="corPincel" value="#000000">
+
+        <label for="tamanhoPincel">Tamanho do Pincel:</label>
+        <input type="range" id="tamanhoPincel" min="1" max="50" value="2">
+    </div>
+    <br>
+    <canvas id="canvasDesenho" width="500" height="300"></canvas>
+    <br>
+    <button id="botaoLimpar">Limpar Canvas</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
